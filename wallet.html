@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E Trade - Wallet</title>
+    <link rel="icon" type="image/x-icon" href="images/fav-icon.png">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.0/dist/css/bootstrap.min.css" integrity="sha384-B0vP5xmATw1+K9KRQjQERJvTumQW0nPEzvF6L/Z6nronJ3oUOFUFpCjEUQouq2+l" crossorigin="anonymous">
+    <link href="css/main.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" integrity="sha384-wvfXpqpZZVQGK6TAh5PVlGOfQNHSoD2xbE+QkPxCAFlNEevoEH3Sl0sibVcOQVnN" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/jquery.fancybox.min.css"/>
+    <link rel="stylesheet" type="text/css" href="css/slick.css"/>
+    <link rel="stylesheet" type="text/css" href="css/slick-theme.css"/>
+    <link rel="stylesheet" href="css/animate.css">
+  </head>
+  <body class="screen-bg">
+    <!-- HEADER SECTION BEGIN -->
+    <header>
+      <div class="container-fluid">
+        <div class="row nav-bar-row">
+          <div class="col-md-12 col-sm-12 col-12">
+            <div class="header-flex">
+              <nav class="navbar navbar-expand-lg navbar-dark">
+                <div class="logo-bar">
+                <a href="javascript:(0)"><img src="images/logo2.png" alt="image" class="img-fluid"></a>
+                </div>
+                <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                  <ul class="navbar-nav mr-auto">
+                    <li class="nav-item dropdown">
+                      <a class="nav-link dropdown-toggle" href="javascriptvoid:(0)" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                      Market
+                      </a>
+                    </li>
+                    <li class="nav-item dropdown">
+                      <a class="nav-link dropdown-toggle" href="javascriptvoid:(0)" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                      Positions
+                      </a>
+                    </li>
+                    <li class="nav-item dropdown">
+                      <a class="nav-link dropdown-toggle active" href="javascriptvoid:(0)" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                      Wallet
+                      </a>
+                    </li>
+                    <li class="nav-item dropdown">
+                      <a class="nav-link dropdown-toggle" href="javascriptvoid:(0)" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                      BidS
+                      </a>
+                    </li>
+                    <li class="nav-item dropdown">
+                      <a class="nav-link dropdown-toggle" href="javascriptvoid:(0)" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                      Security
+                      </a>
+                    </li>
+                    <li>
+                      <div class="avatar-dropdown mobile-show">
+                        <nav class="dropdownContainer"> 
+                          <a class="mini-photo-wrapper dropdown-toggle" href="javascriptvoid:(0)">
+                          <div class="avatar-content">
+                            <h6 class="account-heading">MyAccount</h6>
+                            <div class="avatar-round-img ">
+                              <img class="mini-photo" src="images/avatar-logo.png" width="36" height="36"/> 
+                            </div>
+                          </div>
+                          </a>
+                          <ul class="dropdown-one">
+                            <li>
+                              <div class="img-dropdown">
+                                <img src="images/avatar-logo.png" align="image" class="img-fluid">
+                                <h5>Bruce Wayne</h5>
+                                <p>wayne@gmail.com</p>
+                              </div>
+                            </li>
+                            <li><a href="javascript:(0)"><i class="fa fa-user" aria-hidden="true"></i> Profile</a></li>
+                            <li><a href="javascript:(0)"><i class="fa fa-credit-card-alt wallet-card" aria-hidden="true"></i> My Wallet</a></li>
+                            <li><a href="javascript:(0)"><i class="fa fa-cog" aria-hidden="true"></i> Settings</a></li>
+                            <li><a href="javascript:(0)"><i class="fa fa-question-circle" aria-hidden="true"></i> Support</a></li>
+                            <li><a href="javascript:(0)"><i class="fa fa-power-off" aria-hidden="true"></i> Logout</a></li>
+                          </ul>
+                          </nav>
+                      </div>
+                    </li>
+                </ul>
+              </div>
+            </nav>
+            <div class="avatar-dropdown">
+              <nav class="dropdownContainer"> 
+                <a class="mini-photo-wrapper dropdown-toggle" href="javascriptvoid:(0)">
+                <div class="avatar-content">
+                  <h6 class="account-heading">MyAccount</h6>
+                  <div class="avatar-round-img ">
+                    <img class="mini-photo" src="images/avatar-logo.png" width="36" height="36"/> 
+                  </div>
+                </div>
+                </a>
+                <ul class="dropdown-one">
+                  <li>
+                    <div class="img-dropdown">
+                      <img src="images/avatar-logo.png" align="image" class="img-fluid">
+                      <h5>Bruce Wayne</h5>
+                      <p>wayne@gmail.com</p>
+                    </div>
+                  </li>
+                  <li><a href="javascript:(0)"><i class="fa fa-user" aria-hidden="true"></i> Profile</a></li>
+                  <li><a href="javascript:(0)"><i class="fa fa-credit-card-alt wallet-card" aria-hidden="true"></i> My Wallet</a></li>
+                  <li><a href="javascript:(0)"><i class="fa fa-cog" aria-hidden="true"></i> Settings</a></li>
+                  <li><a href="javascript:(0)"><i class="fa fa-question-circle" aria-hidden="true"></i> Support</a></li>
+                  <li><a href="javascript:(0)"><i class="fa fa-power-off" aria-hidden="true"></i> Logout</a></li>
+                </ul>
+                </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+      </div>
+    </header>
+    <!-- HEADER SECTION END -->
+    <!-- WALLET COUNT SECTION BEGIN -->
+    <section class="wallet-count-sec">
+      <div class="container-fluid">
+        <div class="row">
+          <div class="col-md-12 col-sm-12 col-12">
+            <div class="wallet-count-content">
+              <div class="wallet-box-flex">
+                <div class="wallet-box-content">
+                  <p>Total Equity</p>
+                  <span>$555.32</span>
+                </div>
+                <div class="wallet-box-content blue-box-content">
+                  <p>Deposit Funds</p>
+                  <span>$200.00</span>
+                </div>
+                <div class="wallet-box-content red-box-content">
+                  <p>Withdraw Funds</p>
+                  <span>$350.00</span>
+                </div>
+                <div class="wallet-box-content green-box-content">
+                  <p>Available Funds</p>
+                  <span>$52.37</span>
+                </div>
+                <div class="wallet-box-content green-box-content">
+                  <p>Available Funds to Trade</p>
+                  <span>$50.37</span>
+                </div>
+              </div>
+            </div>
+            <div class="bank-tranfer">
+              <h6>Withdraw</h6>
+              <div class="bank-tranfer-btn bank-tranfer-btn-modal">
+                <a href="javascriptvoid:(0)" data-toggle="modal" data-target="#myModal" class="btn btn-primary"><i class="fa fa-university" aria-hidden="true"></i> Bank Transfer</a>
+                <div class="modal modal3-step fade modal-center" id="myModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                  <div class="modal-dialog" role="document">
+                    <div class="modal-content">
+                      <div class="modal-header">
+                        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                          <span aria-hidden="true">&times;</span>
+                        </button>
+                      </div>
+                      <div class="modal-body">
+                        <div class="modal-body-content">
+                          <h4><i class="fa fa-university" aria-hidden="true"></i> Withdraw to Bank</h4>
+                          <a href="javascriptvoid:(0)" class="add-account-link">Add new account</a>
+                          <div class="modal-box-content">
+                            <div class="modal-listing-content">
+                              <ul>
+                                <li>Bank Name: <span>Belmont Bank of America</span></li>
+                                <li>Account Title: <span>Bruce Wayne</span></li>
+                                <li>Account Number: <span>000356524589655665</span></li>
+                              </ul>
+                            </div>
+                            <div class="modal-listing-btn">
+                              <button type="button" class="btn btn-primary">Confirm</button>
+                            </div>
+                          </div>
+                          <div class="modal-drop-listing">
+                            <div class="modal-drop-list-inner">
+                              <select class="form-control">
+                                <option>Select Bank Account</option>
+                                <option>Select Bank Account</option>
+                                <option>Select Bank Account</option>
+                              </select>
+                            </div>
+                            <div class="wallet-withdraw">
+                              <div class="wallet-select-field">
+                                <select class="form-control">
+                                  <option>Select Wallet</option>
+                                  <option>Select Wallet</option>
+                                  <option>Select Wallet</option>
+                                </select>
+                              </div>
+                              <div class="wallet-select-field">
+                                <select class="form-control">
+                                  <option>Amount to Withdraw</option>
+                                  <option>Amount to Withdraw</option>
+                                  <option>Amount to Withdraw</option>
+                                </select>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="modal-footer modal-next-btn">
+                        <button type="button" class="btn btn-primary add-next-step" data-toggle="modal" data-target="#myModal-step1">Next</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="modal modal4-step fade modal-center" id="myModal-step1" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                  <div class="modal-dialog" role="document">
+                    <div class="modal-content">
+                      <div class="modal-header">
+                        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                          <span aria-hidden="true">&times;</span>
+                        </button>
+                      </div>
+                      <div class="modal-body">
+                        <div class="modal-body-content">
+                          <h4><i class="fa fa-university" aria-hidden="true"></i> Withdraw to Bank</h4>
+                          <p class="withdraw-summary-text">Withdraw Summary</p>
+                          <div class="balance-amount-re">
+                            <ul>
+                              <li class="bank-name-heading">Bank Name: <span class="bank-amount pull-right">Amount</span></li>
+                              <li>Belmont Bank of America <span class="pull-right">$560</span></li>
+                              <li>Fees <span class="pull-right">$30</span></li>
+                            </ul>
+                            <p class="withdraw-box">Amount to Withdraw <span class="pull-right">$590</span></p>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="modal-footer modal-next-btn">
+                        <button type="button" class="btn btn-primary add-step-modal" data-toggle="modal" data-target="#myModal-step2">Confirm</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="modal modal5-step fade modal-center" id="myModal-step2" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                  <div class="modal-dialog" role="document">
+                    <div class="modal-content">
+                      <div class="modal-header">
+                        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                          <span aria-hidden="true">&times;</span>
+                        </button>
+                      </div>
+                      <div class="modal-body">
+                        <div class="modal-body-content">
+                          <h4> $590 Are on their way!</h4>
+                          <p class="withdraw-summary-text">Fund should land in your bank account within 7 business days</p>
+                        </div>
+                      </div>
+                      <div class="modal-footer modal-next-btn">
+                        <button type="button" class="btn btn-primary" data-dismiss="modal">Back to Wallet</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <a href="javascriptvoid:(0)" class="btn btn-primary"><i class="fa fa-paypal" aria-hidden="true"></i> Paypal</a>
+              </div>
+            </div>
+            <div class="bank-tranfer">
+              <h6 class="deposit-gr">Deposit</h6>
+              <div class="bank-tranfer-btn">
+                <a href="javascriptvoid:(0)" class="btn btn-primary"><i class="fa fa-credit-card-alt" aria-hidden="true"></i> Credit Card</a>
+                <a href="javascriptvoid:(0)" class="btn btn-primary"><i class="fa fa-paypal" aria-hidden="true"></i> Paypal</a>
+              </div>
+            </div>
+            <div class="transaction-content">
+              <h4>Transactions</h4>
+              <div class="transaction-table">
+                <div class="table-responsive">
+                  <table class="table table-bordered">
+                    <thead>
+                      <tr>
+                        <th scope="col">Date</th>
+                        <th scope="col">Transaction Type</th>
+                        <th scope="col">Status</th>
+                        <th scope="col">Amount</th>
+                        <th scope="col">Action</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>19 Jul 2022</td>
+                        <td>Bank Transfer</td>
+                        <td>Complete</td>
+                        <td>$1520</td>
+                        <td>Withdraw</td>
+                      </tr>
+                      <tr>
+                        <td>19 Jul 2022</td>
+                        <td>Card</td>
+                        <td>Complete</td>
+                        <td>$1520</td>
+                        <td>Deposit</td>
+                      </tr>
+                      <tr>
+                        <td>19 Jul 2022</td>
+                        <td>Bank Transfer</td>
+                        <td>Complete</td>
+                        <td>$1520</td>
+                        <td>Withdraw</td>
+                      </tr>
+                      <tr>
+                        <td>19 Jul 2022</td>
+                        <td>Bank Transfer</td>
+                        <td>Complete</td>
+                        <td>$1520</td>
+                        <td>Withdraw</td>
+                      </tr>
+                      <tr>
+                        <td>19 Jul 2022</td>
+                        <td>Paypal</td>
+                        <td>Complete</td>
+                        <td>$1520</td>
+                        <td>Deposit</td>
+                      </tr>
+                      <tr>
+                        <td>19 Jul 2022</td>
+                        <td>Bank Transfer</td>
+                        <td>Complete</td>
+                        <td>$1520</td>
+                        <td>Withdraw</td>
+                      </tr>
+                      <tr>
+                        <td>19 Jul 2022</td>
+                        <td>Bank Transfer</td>
+                        <td>Complete</td>
+                        <td>$1520</td>
+                        <td>Withdraw</td>
+                      </tr>
+                      <tr>
+                        <td>19 Jul 2022</td>
+                        <td>Paypal</td>
+                        <td>Complete</td>
+                        <td>$1520</td>
+                        <td>Withdraw</td>
+                      </tr>
+                      <tr>
+                        <td>19 Jul 2022</td>
+                        <td>Card</td>
+                        <td>Complete</td>
+                        <td>$1520</td>
+                        <td>Deposit</td>
+                      </tr>
+                      <tr>
+                        <td>19 Jul 2022</td>
+                        <td>Bank Transfer</td>
+                        <td>Complete</td>
+                        <td>$1520</td>
+                        <td>Withdraw</td>
+                      </tr>
+                      <tr>
+                        <td>19 Jul 2022</td>
+                        <td>Paypal</td>
+                        <td>Complete</td>
+                        <td>$1520</td>
+                        <td>Deposit</td>
+                      </tr>
+                      <tr>
+                        <td>19 Jul 2022</td>
+                        <td>Bank Transfer</td>
+                        <td>Complete</td>
+                        <td>$1520</td>
+                        <td>Withdraw</td>
+                      </tr>
+                      <tr>
+                        <td>19 Jul 2022</td>
+                        <td>Paypal</td>
+                        <td>Complete</td>
+                        <td>$1520</td>
+                        <td>Withdraw</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- WALLET COUNT SECTION END -->
+    <!-- COPYRIGHT SECTION BEGIN -->
+    <section class="copyright-sec">
+      <div class="container-fluid">
+        <div class="row">
+          <div class="col-md-12 col-sm-12 col-12">
+            <p>© 2022 E-Trade. Trademarks and brands are the property of their respective owners.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- COPYRIGHT SECTION END -->
+    <!-- Latest compiled JavaScript -->
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.0/dist/js/bootstrap.bundle.min.js" integrity="sha384-Piv4xVNRyMGpqkS2by6br4gNJ7DXjqk09RmUpJ8jgGtD7zP9yug3goQfGII0yAns" crossorigin="anonymous"></script>
+    <script src="js/main.js"></script>
+    <script type="text/javascript" src="js/slick.min.js"></script>
+    <script src="js/wow.min.js"></script>
+    <script src="js/jquery.fancybox.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/3.8.0/chart.min.js" integrity="sha512-sW/w8s4RWTdFFSduOTGtk4isV1+190E/GghVffMA9XczdJ2MDzSzLEubKAs5h0wzgSJOQTRYyaz73L3d6RtJSg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script>
+      new WOW().init();
+    </script>
+    <script>
+      document.querySelector('.mini-photo-wrapper').addEventListener('click', function() {
+        document.querySelector('.menu-container').classList.toggle('active');
+      });
+    </script>
+    <script>
+      $(document).ready(function(){
+      $('a[href="#search"]').on('click', function(event) {                    
+      $('#search').addClass('open');
+      $('#search > form > input[type="search"]').focus();
+      });            
+      $('#search, #search button.close').on('click keyup', function(event) {
+      if (event.target == this || event.target.className == 'close' || event.keyCode == 27) {
+      $(this).removeClass('open');
+      }
+      });            
+      });
+    </script>
+    <script>
+      $(function() {
+       $('.dropdown-toggle').click(function() {
+       $(this).next('.dropdown-one').toggle( 400 );
+      });
+      $(document).click(function(e) {
+        var target = e.target;
+        if (!$(target).is('.dropdown-toggle') && !$(target).parents().is('.dropdown-toggle')) {
+          $('.dropdown-one').hide() ;
+        }
+      });
+      });
+    </script>
+    <script>
+        $('.add-next-step').click(function () {
+            $('.modal3-step').modal('hide');
+            $('.modal4-step').modal('show');
+        });
+        $('.add-step-modal').click(function () {
+            $('.modal4-step').modal('hide');
+            $('.modal5-step').modal('show');
+        });
+    </script>
+  </body>
+</html>
